@@ -1,0 +1,41 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "Template Express Server",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Almagribi/template.git"
+  },
+  "keywords": [
+    "template-express-server"
+  ],
+  "author": "alma dev",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Almagribi/template/issues"
+  },
+  "homepage": "https://github.com/Almagribi/template#readme",
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.9.2",
+    "axios": "^1.12.2",
+    "bcrypt": "^6.0.0",
+    "body-parser": "^1.20.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.0.2",
+    "nanoid": "^5.1.6",
+    "nodemon": "^3.1.9",
+    "pg": "^8.16.3",
+    "react-redux": "^9.2.0",
+    "uuid": "^13.0.0"
+  },
+  "type": "module"
+}
